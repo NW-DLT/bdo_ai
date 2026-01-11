@@ -1,0 +1,34 @@
+forward_dash:
+  description: "Рывок вперёд"
+  sequence:
+    - input: move_forward
+      duration: 0.1
+    - input: skill_rb
+      duration: 2
+
+slanted_balance:
+  description: "Назад + RB удар"
+  sequence:
+    - input: skill_rb
+      direction: back
+      duration: 2
+
+twilight_dash:
+  description: "Назад + LB удар"
+  sequence:
+    - input: skill_lb
+      direction: back
+      duration: 2
+
+rb_lb_combo:
+  description: "RB + LB одновременно"
+  sequence:
+    - buttons: [skill_rb, skill_lb]
+      duration: 2
+
+back_rb_lb:
+  description: "Назад + RB + LB"
+  sequence:
+    - buttons: [skill_rb, skill_lb]
+      direction: back
+      duration: 2
